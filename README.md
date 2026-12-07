@@ -7,7 +7,9 @@ Agentic AI · Generative AI · Enterprise RAG
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=680&lines=4%2B+Years+Building+Production+AI+%26+FinTech+Systems;Enterprise+RAG+%C2%B7+Multi-Agent+Systems+%C2%B7+Financial+ERPs;AI+Architect+%C2%B7+Global+Consultant+%C2%B7+IEEE+Researcher" alt="Typing SVG" />
+<a href="https://github.com/Rajapandi03">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=680&lines=4%2B+Years+Building+Production+AI+%26+FinTech+Systems;Enterprise+RAG+%7C+Multi-Agent+Systems+%7C+Financial+ERPs;AI+Architect+%7C+Global+Consultant+%7C+IEEE+Researcher" alt="Typing SVG" />
+</a>
 
 <br/>
 
@@ -15,7 +17,7 @@ Agentic AI · Generative AI · Enterprise RAG
 <a href="https://rajapandi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" /></a>
 <a href="https://github.com/Rajapandi03"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" /></a>
 <a href="mailto:rajapandi2618@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
-<img src="https://komarev.com/ghpvc/?username=Rajapandi03&label=VIEWS&color=38BDF8&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Rajapandi03&label=VIEWS&color=38BDF8&style=for-the-badge&base=400" />
 
 </div>
 
