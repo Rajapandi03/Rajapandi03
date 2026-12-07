@@ -4,6 +4,10 @@
 
 Dubai, United Arab Emirates
 
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Rajapandi03&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
 ---
 
 ## PROFESSIONAL SUMMARY
@@ -40,8 +44,6 @@ India | Singapore | Saudi Arabia | United Arab Emirates | United States | Canada
 ---
 
 ## AI TRAINING, TECHNICAL SPEAKING & MENTORSHIP
-
-Contributing to technical education and AI knowledge sharing through academic and professional engagements.
 
 **AI Trainer**
 
@@ -127,6 +129,19 @@ Grade A – Excellent
 
 ---
 
+## GITHUB STATISTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rajapandi03&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajapandi03&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Rajapandi03&theme=github-dark-blue&hide_border=true" width="70%" />
+</p>
+
+---
+
 ## PROFESSIONAL PROFILES
 
 - LinkedIn: https://www.linkedin.com/in/rajapandi6/
@@ -137,4 +152,6 @@ Grade A – Excellent
 
 ---
 
-*Engineering intelligent systems. Advancing applied AI. Delivering technology-driven solutions.*
+<p align="center">
+  <i>Engineering intelligent systems. Advancing applied AI. Delivering technology-driven solutions.</i>
+</p>
