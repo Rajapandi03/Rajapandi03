@@ -1,6 +1,6 @@
 # Rajapandi B
-**AI Engineer & Architect** | Agentic AI • Generative AI • Enterprise RAG  
-📍 Dubai, United Arab Emirates
+**AI Engineer & Architect** | Agentic AI · Generative AI · Enterprise RAG  
+Dubai, United Arab Emirates
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Rajapandi03&label=Profile%20Views&color=0969DA&style=flat-square" />
@@ -8,51 +8,46 @@
 
 ---
 
-### 💡 What I Do
-I design and build production-ready AI systems that solve real-world business problems—combining AI engineering, scalable backend architecture, and practical automation.
+### What I Do
+I architect and build production-grade AI systems that solve real-world business problems—bridging applied AI engineering, scalable backend architecture, and enterprise automation.
 
-- **Agentic AI & Multi-Agent Systems** – Autonomous workflows and tool-using agents
-- **Generative AI & LLM Applications** – Custom enterprise copilots and intelligent pipelines
-- **Enterprise RAG & Knowledge Systems** – Hybrid search, semantic retrieval, and evaluation
-- **AI Business Automation** – End-to-end process automation and API integrations
-- **Training & Mentorship** – Technical speaker, bootcamp instructor, and mentor for AI/ML students
+- **Agentic AI & Multi-Agent Systems** — Autonomous workflows, tool-using agents, and orchestration
+- **Generative AI & LLM Applications** — Custom enterprise copilots and production inference pipelines
+- **Enterprise RAG & Knowledge Systems** — Hybrid retrieval, semantic search, re-ranking, and evaluation
+- **AI Process Automation** — End-to-end workflow automation, AI-integrated ERPs, and scalable APIs
+- **Technical Leadership & Mentorship** — Keynote speaker, bootcamp instructor, and AI/ML mentor
 
 ---
 
-### 💼 Experience
+### Experience
+**AI Engineer & Architect — 4+ Years Professional Experience**  
+*Leading end-to-end AI engineering across enterprise FinTech (MENA Capital, Dubai), AI SaaS (True Life Global, Singapore), and GenAI product teams (Persici, UAE & TACSS LLP).*
+- **Enterprise AI, FinTech & Financial ERPs:** Architected AI-integrated Financial ERP systems, production AI customer support agents, Enterprise RAG pipelines, CRM integrations, and real-time AI market prediction systems.
+- **High-Performance GenAI:** Engineered a bilingual (Arabic/English) GPT-4 platform with a 4-tier RAG recommendation cascade and non-blocking memory pipeline—reducing critical latency by **66x** (33s to under 500ms).
+- **Full-Stack AI SaaS:** Built and deployed production AI-powered SaaS platforms for business automation and intelligent enterprise workflows.
+- **Voice & Multimodal Agents:** Developed multilingual (English/Tamil) AI interview agents with Whisper STT/TTS and automated ATS resume optimization engines.
+
 **Freelance AI Engineer & Consultant**  
-*Delivering AI and software solutions for clients across UAE, Saudi Arabia, India, Singapore, USA, Canada, and Egypt.*
-- Architected custom Generative AI, Agentic AI, and Enterprise RAG platforms.
-- Built scalable FastAPI backends, cloud integrations, and automated business workflows.
+*Delivering production AI and software systems for clients across the UAE, Saudi Arabia, India, Singapore, USA, Canada, and Egypt.*
+- Architected custom Generative AI, Agentic AI, and Enterprise RAG platforms tailored to business operations.
+- Engineered scalable backend systems, cloud deployments, and automated enterprise workflows.
 
 **AI Trainer, Speaker & Mentor**
-- Conducted Agentic AI bootcamps, Generative AI seminars, and academic workshops (CSBS, AIML, CSE).
-- Mentored students in Python, LLMs, AI Agents, and RAG systems.
+- Led hands-on Agentic AI bootcamps, Generative AI seminars, and academic workshops (CSBS, AIML, CSE).
+- Mentored engineering students and developers in Python, LLMs, AI Agents, and RAG architecture.
 
 ---
 
-### 🛠️ Core Tech Stack
-| Domain | Technologies |
-| :--- | :--- |
-| **Agentic AI & LLMs** | LangGraph, LangChain, CrewAI, AutoGen, MCP, OpenAI, GPT-4, Gemini, Llama, Groq, Hugging Face |
-| **GenAI & RAG** | LlamaIndex, ChromaDB, pgvector, Hybrid Search, BM25, Re-ranking, RAG Evaluation, Fine-Tuning |
-| **AI & ML** | Python, PyTorch, TensorFlow, Scikit-Learn, OpenCV, Deep Learning |
-| **Backend & DB** | FastAPI, REST APIs, AsyncIO, Microservices, PostgreSQL, Supabase, SQL |
-| **Cloud & DevOps** | Microsoft Azure, AWS, Docker, GitHub Actions, CI/CD |
-| **Frontend** | React.js, JavaScript, HTML5, CSS3 |
+### Publications, Recognition & Education
+- **IEEE Researcher** — Published 2 research papers across international conferences
+- **Author** — *Working with AI: How Modern Tools Fit into Real Life*
+- **Best Outgoing Student** — Sethu Institute of Technology | **Microsoft One Million Prompters Certified**
+- **B.Tech in Computer Science & Business Systems** — Sethu Institute of Technology (Anna University)
+- **Honours Diploma in Computer Applications** — Grade A (Excellent)
 
 ---
 
-### 🏆 Publications, Recognition & Education
-- **IEEE Researcher** – Published 2 research papers across international conferences
-- **Author** – *Working with AI: How Modern Tools Fit into Real Life*
-- **Best Outgoing Student** – Sethu Institute of Technology | **Microsoft One Million Prompters Certified**
-- **B.Tech in Computer Science & Business Systems** – Sethu Institute of Technology (Anna University)
-- **Honours Diploma in Computer Applications** – Grade A (Excellent)
-
----
-
-### 📊 GitHub Analytics
+### GitHub Analytics
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Rajapandi03&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=79C0FF" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajapandi03&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="165" />
@@ -64,8 +59,8 @@ I design and build production-ready AI systems that solve real-world business pr
 
 ---
 
-### 🤝 Connect
-[LinkedIn](https://linkedin.com/in/rajapandi6) • [Portfolio](https://rajapandi-portfolio.vercel.app) • [GitHub](https://github.com/Rajapandi03) • [Email](mailto:rajapandi2618@gmail.com)
+### Connect
+[LinkedIn](https://linkedin.com/in/rajapandi6) · [Portfolio](https://rajapandi-portfolio.vercel.app) · [GitHub](https://github.com/Rajapandi03) · [Email](mailto:rajapandi2618@gmail.com)
 
 <p align="center">
   <sub><b>Building Intelligent AI Systems</b></sub>
