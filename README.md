@@ -1,71 +1,140 @@
-# Hi, I'm Rajapandi B 👋
+# Rajapandi B
 
-**AI Engineer & Architect | Production GenAI, RAG & Multi-Agent Systems**
+**AI Engineer & Architect | Agentic AI | Generative AI | Enterprise RAG | International AI Consultant**
 
-![Profile views](https://komarev.com/ghpvc/?username=rajapandi03&color=blue)
-
-## 🌟 About Me
-- 💻 **AI Engineer based in Dubai, UAE**: architecting and deploying enterprise AI systems on **Microsoft Azure**
-- 🏗️ I own the full lifecycle: architecture, backend, LLM integration, APIs, orchestration, deployment and monitoring
-- 🌍 3+ years of experience building production-grade AI for clients across the UAE, Singapore, India and Saudi Arabia
-- 🎓 B.Tech Computer Science & Business Systems, Sethu Institute of Technology
-- 📚 Published author and IEEE presenter. Book: *"Working with AI"* (Amazon KDP)
-- 🌐 Personal brand: **Life with RP**
+Dubai, United Arab Emirates
 
 ---
 
-## 🔧 What I Build
-- 🤖 **Production AI Agents** with tool calling, workflows and CRM/enterprise integrations
-- 📚 **Enterprise RAG** over company documents, policies and business data
-- ⚡ **Real-time data pipelines** and low-latency AI backends
-- 📈 **AI-driven financial data processing** and market analysis
-- 🌐 **Full-stack AI web apps**, deployed and maintained end to end
+## PROFESSIONAL SUMMARY
+
+AI Engineer and Architect specializing in designing, developing and implementing intelligent AI systems, Generative AI applications, Agentic AI architectures, Enterprise RAG solutions and business automation.
+
+With 3+ years of combined professional, freelance and contract experience, I have collaborated with international clients and businesses across India, Singapore, Saudi Arabia, United Arab Emirates, United States, Canada and Egypt.
+
+Alongside engineering, I contribute to AI education and technical knowledge sharing as an AI Trainer, Technical Speaker, Resource Person and Mentor. I conduct Generative AI seminars, Agentic AI bootcamps, technical workshops and mentoring sessions for students and aspiring developers.
+
+My professional focus combines AI engineering, system architecture, enterprise integration, production-oriented development and technical education.
 
 ---
 
-## 🛠️ Tech Stack
+## INTERNATIONAL FREELANCE & CONSULTING
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python (OOP, AsyncIO), SQL, JavaScript |
-| **Agentic AI** | LangGraph, LangChain, CrewAI, AutoGen, ReAct, Agent Memory, Human-in-the-Loop |
-| **GenAI & LLMs** | OpenAI GPT-4, Llama 3, Groq, Gemini, Hugging Face, QLoRA, Ollama, vLLM |
-| **RAG & Search** | Hybrid Search (Dense + BM25), Re-ranking, LlamaIndex, ChromaDB, pgvector |
-| **Evaluation & Safety** | Ragas, Langfuse, LangSmith, Guardrails, Prompt-Injection Defense |
-| **ML & Vision** | PyTorch, TensorFlow, OpenCV, Scikit-Learn |
-| **Cloud & Backend** | Azure, AWS, Docker, FastAPI, Supabase, PostgreSQL, GitHub Actions (CI/CD) |
-| **Frontend** | React, HTML5, CSS3 |
+Working with international clients and businesses across multiple geographical markets, delivering software engineering, AI development and technology solutions.
 
----
+**International Client Engagement Regions**
 
-## 🚀 Featured Projects
+India | Singapore | Saudi Arabia | United Arab Emirates | United States | Canada | Egypt
 
-### 🎁 HadiyaAI: Arabic-English GenAI Gift Recommendation Platform
-GPT-4 powered bilingual conversational AI with RAG.
-- ⚡ Cut response latency **66×** (33s → under 500ms) by fixing a Unicode regex bug in Arabic language detection
-- 🧠 Built a 4-tier recommendation cascade: structured match → keyword search → semantic search (RAG) → fallback
+**Areas of Engagement**
 
-### 📧 AI Email & CRM Automation
-FastAPI + Groq LLM + Resend + Supabase (PostgreSQL) + GitHub Actions
-- Automates lead capture, email parsing and customer follow-ups for export/trade businesses
-
-### 🧭 Edge AI Navigation System for the Visually Impaired
-Real-time computer vision system, published as an **IEEE paper**.
-- 🎯 Detects objects and announces distances
-- 📖 Reads and speaks written text
-- 🚦 Recognizes traffic signals
-
-[View project](https://github.com/Rajapandi03/REPO-NAME)
+- Artificial Intelligence Engineering
+- Generative AI and LLM Application Development
+- Agentic AI and Multi-Agent Systems
+- Enterprise RAG and Knowledge Management
+- Intelligent Business Process Automation
+- Custom Software and Web Application Development
+- AI Integration and Technical Consulting
+- Backend Engineering and API Development
 
 ---
 
-## 📊 GitHub Stats
-![Rajapandi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajapandi03&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajapandi03&layout=compact&theme=radical)
+## AI TRAINING, TECHNICAL SPEAKING & MENTORSHIP
+
+Contributing to technical education and AI knowledge sharing through academic and professional engagements.
+
+**AI Trainer**
+
+Conducting technical training sessions covering Generative AI, Large Language Models, AI Agents and practical AI development.
+
+**Technical Speaker**
+
+Delivering seminars and knowledge-sharing sessions on Generative AI, emerging technologies and real-world AI applications.
+
+**Resource Person**
+
+Participating in academic technical programs, institutional seminars and specialized knowledge-sharing sessions.
+
+**Agentic AI Bootcamp Instructor**
+
+Conducting technical bootcamps for CSBS, AIML and CSE students, introducing modern AI agent architectures and practical implementation.
+
+**AI Mentor**
+
+Guiding students and aspiring developers in Python, Generative AI, Agentic AI, RAG architectures and real-world application development.
 
 ---
 
-## 📫 Let's Connect
-- 📧 [rajapandi2618@gmail.com](mailto:rajapandi2618@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/rajapandi6)
-- 🌐 [Portfolio](https://rajapandiportfolio.vercel.app)
+## CORE TECHNICAL EXPERTISE
+
+**Agentic AI & LLM Engineering**
+
+LangGraph, LangChain, CrewAI, AutoGen, OpenAI API, GPT-4, Gemini, Llama, Groq, Hugging Face, Ollama, vLLM, Tool Calling, Function Calling, Multi-Agent Orchestration, Agent Memory, Model Context Protocol (MCP).
+
+**Generative AI & LLM Applications**
+
+Prompt Engineering, Context Engineering, LLM Application Development, Structured Outputs, Fine-Tuning, QLoRA, Inference Optimization, Conversational AI, Multimodal AI.
+
+**Enterprise RAG & Knowledge Engineering**
+
+LlamaIndex, ChromaDB, pgvector, Vector Databases, Dense Retrieval, BM25, Hybrid Search, Semantic Search, Re-ranking, Document Intelligence, RAG Evaluation.
+
+**AI Evaluation, Security & Reliability**
+
+RAGAS, LangSmith, Langfuse, LLM Evaluation, Hallucination Detection, Guardrails, Prompt Injection Defense, Access Control, Human-in-the-Loop, AI Observability.
+
+**Machine Learning & Computer Vision**
+
+PyTorch, TensorFlow, Scikit-Learn, OpenCV, Deep Learning, Object Detection, Image Processing, Model Integration.
+
+**Backend & API Engineering**
+
+Python, AsyncIO, FastAPI, REST APIs, Microservices, Webhooks, API Integration, SQL, PostgreSQL, Supabase.
+
+**Cloud, DevOps & Production Engineering**
+
+Microsoft Azure, AWS, Docker, GitHub Actions, CI/CD, Cloud Deployment, Logging, Monitoring, Production Optimization.
+
+**Frontend & Application Development**
+
+React.js, JavaScript, HTML5, CSS3, Responsive Web Applications.
+
+**Data Engineering & Automation**
+
+Data Processing, ETL Pipelines, Workflow Automation, Database Integration, Event-Driven Workflows, Background Processing.
+
+---
+
+## PUBLICATIONS & RECOGNITION
+
+- IEEE Researcher: Two research papers across two international conferences.
+- Published Author: *Working with AI: How Modern Tools Fit into Real Life*, published through Amazon Kindle Direct Publishing.
+- Best Outgoing Student: B.Tech Computer Science and Business Systems, Sethu Institute of Technology.
+- Microsoft One Million Prompters Certification.
+
+---
+
+## EDUCATION
+
+**Bachelor of Technology (B.Tech)**
+
+Computer Science and Business Systems  
+Sethu Institute of Technology | Anna University
+
+**Honours Diploma in Computer Applications**
+
+Grade A – Excellent
+
+---
+
+## PROFESSIONAL PROFILES
+
+- LinkedIn: https://www.linkedin.com/in/rajapandi6/
+- GitHub: https://github.com/Rajapandi03
+- Portfolio: https://rajapandi-portfolio.vercel.app/
+- Email: rajapandi2618@gmail.com
+- Location: Dubai, United Arab Emirates
+
+---
+
+*Engineering intelligent systems. Advancing applied AI. Delivering technology-driven solutions.*
